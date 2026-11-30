@@ -1,0 +1,13 @@
+[package]
+name = "vouch-relay"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ed25519-dalek = "3.0.0"
+futures-util = "0.3.34"
+getrandom = "0.4.3"
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "sync", "time"] }
+tokio-tungstenite = "0.30.0"
+vouch-proto = { path = "../vouch-proto" }

@@ -1,0 +1,10 @@
+[package]
+name = "vouch-proto"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+blake3 = "1.8.8"
+ciborium = "0.2.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_bytes = "0.11.19"
